@@ -1,0 +1,11 @@
+export { AnalyticsChart } from "./analytics-chart"
+export { Header as DashboardHeader } from "./header"
+export { LeadsTable } from "./leads-table"
+export { DashboardPageHeader } from "./page-header"
+export { PropertyShowcase } from "./property-showcase"
+export { QuickActions } from "./quick-actions"
+export { RecentActivity } from "./recent-activity"
+export { Sidebar as DashboardSidebar } from "./sidebar"
+export { StatsCards } from "./stats-cards"
+export { WhatsAppWidget } from "./whatsapp-widget"
+
